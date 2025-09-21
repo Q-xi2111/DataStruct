@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\union.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Unionfind\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/main.c",
+  "output": "CMakeFiles/union.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\union.dir\\quickfind.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Unionfind\\quickfind.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/quickfind.c",
+  "output": "CMakeFiles/union.dir/quickfind.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\union.dir\\quickunion.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Unionfind\\quickunion.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Unionfind/quickunion.c",
+  "output": "CMakeFiles/union.dir/quickunion.c.obj"
+}
+]

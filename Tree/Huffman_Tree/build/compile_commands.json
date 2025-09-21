@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Huffman_Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Huffmantree.dir\\HuffmanTree.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\Huffman_Tree\\HuffmanTree.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Huffman_Tree/HuffmanTree.c",
+  "output": "CMakeFiles/Huffmantree.dir/HuffmanTree.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Huffman_Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Huffmantree.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\Huffman_Tree\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Huffman_Tree/main.c",
+  "output": "CMakeFiles/Huffmantree.dir/main.c.obj"
+}
+]

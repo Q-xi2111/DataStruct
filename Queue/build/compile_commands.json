@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\ArrayQueue.dir\\ArrayQueue.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Queue\\ArrayQueue.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/ArrayQueue.c",
+  "output": "CMakeFiles/ArrayQueue.dir/ArrayQueue.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\ArrayQueue.dir\\ArrayQueue_test.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Queue\\ArrayQueue_test.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/ArrayQueue_test.c",
+  "output": "CMakeFiles/ArrayQueue.dir/ArrayQueue_test.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\LinkQueue.dir\\LinkQueue_test.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Queue\\LinkQueue_test.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/LinkQueue_test.c",
+  "output": "CMakeFiles/LinkQueue.dir/LinkQueue_test.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\LinkQueue.dir\\LinkQueue.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Queue\\LinkQueue.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Queue/LinkQueue.c",
+  "output": "CMakeFiles/LinkQueue.dir/LinkQueue.c.obj"
+}
+]

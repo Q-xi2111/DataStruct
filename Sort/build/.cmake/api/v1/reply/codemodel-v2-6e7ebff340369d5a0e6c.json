@@ -1,0 +1,195 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "Insert_sort",
+					"jsonFile" : "directory-Insert_sort-Debug-9266073c30c1dedbc6f0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "Insert_sort",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "test_framework",
+					"jsonFile" : "directory-test_framework-Debug-edd52f234ed60ebfbab9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "test_framework",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "Swapsort",
+					"jsonFile" : "directory-Swapsort-Debug-ab560cc080e6345e4b5a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "Swapsort",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "HeapSort",
+					"jsonFile" : "directory-HeapSort-Debug-39e8f6de5a7e9f28bf2a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "HeapSort",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Sort"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "Insertsort",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "TestFrame",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "Swapsort",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "heapsort",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "heapsort::@4eeedfc5b60705b8874e",
+					"jsonFile" : "target-heapsort-Debug-6738c108e071eeb2bbf9.json",
+					"name" : "heapsort",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "insertsort::@7279393a0bbcf68f167b",
+					"jsonFile" : "target-insertsort-Debug-a1b0d9188c978750043e.json",
+					"name" : "insertsort",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "swapsort::@fe8d20c0669fdf00bc97",
+					"jsonFile" : "target-swapsort-Debug-127fae96bd3159a6fbb4.json",
+					"name" : "swapsort",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "testframe::@03c30e94eb82582a7332",
+					"jsonFile" : "target-testframe-Debug-e3403dfa5388d76e0d99.json",
+					"name" : "testframe",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build",
+		"source" : "C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Binary_tree.dir\\Binary_tree.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\Binary_tree.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Binary_tree.c",
+  "output": "CMakeFiles/Binary_tree.dir/Binary_tree.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Binary_tree.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/main.c",
+  "output": "CMakeFiles/Binary_tree.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Binary_tree.dir\\arraystack.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\arraystack.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/arraystack.c",
+  "output": "CMakeFiles/Binary_tree.dir/arraystack.c.obj"
+}
+]

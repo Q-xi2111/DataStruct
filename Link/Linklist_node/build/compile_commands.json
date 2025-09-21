@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/Linklist_node/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/xc.dir/includes_C.rsp -g -o CMakeFiles\\xc.dir\\Linklist.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\Linklist_node\\Linklist.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/Linklist_node/Linklist.c",
+  "output": "CMakeFiles/xc.dir/Linklist.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/Linklist_node/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/xc.dir/includes_C.rsp -g -o CMakeFiles\\xc.dir\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\Linklist_node\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/Linklist_node/main.c",
+  "output": "CMakeFiles/xc.dir/main.obj"
+}
+]

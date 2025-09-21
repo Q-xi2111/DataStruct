@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Toposort.dir/includes_C.rsp -g -o CMakeFiles\\Toposort.dir\\Topologicsort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\Topologicsort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/Topologicsort.c",
+  "output": "CMakeFiles/Toposort.dir/Topologicsort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Topologicsort.dir\\Topologicsort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\Topologicsort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/Topologicsort.c",
+  "output": "CMakeFiles/Topologicsort.dir/Topologicsort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\Topologicsort.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/main.c",
+  "output": "CMakeFiles/Topologicsort.dir/main.c.obj"
+}
+]

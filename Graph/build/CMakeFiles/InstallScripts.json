@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/MinTree/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/matrixGraph/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/CrossLink_Graph/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/ShortPath/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/KeyPath/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/Topologicsort/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Graph/build/Adjacency_List/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

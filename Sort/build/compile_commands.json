@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/Insert_sort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/insertsort.dir/includes_C.rsp -g -o CMakeFiles\\insertsort.dir\\insert_sort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\Insert_sort\\insert_sort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/Insert_sort/insert_sort.c",
+  "output": "Insert_sort/CMakeFiles/insertsort.dir/insert_sort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/Insert_sort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/insertsort.dir/includes_C.rsp -g -o CMakeFiles\\insertsort.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\Insert_sort\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/Insert_sort/main.c",
+  "output": "Insert_sort/CMakeFiles/insertsort.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/test_framework",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/testframe.dir/includes_C.rsp -g -o CMakeFiles\\testframe.dir\\test_framework.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\test_framework\\test_framework.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/test_framework/test_framework.c",
+  "output": "test_framework/CMakeFiles/testframe.dir/test_framework.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/Swapsort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/swapsort.dir/includes_C.rsp -g -o CMakeFiles\\swapsort.dir\\Swapsort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\Swapsort\\Swapsort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/Swapsort/Swapsort.c",
+  "output": "Swapsort/CMakeFiles/swapsort.dir/Swapsort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/Swapsort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/swapsort.dir/includes_C.rsp -g -o CMakeFiles\\swapsort.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\Swapsort\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/Swapsort/main.c",
+  "output": "Swapsort/CMakeFiles/swapsort.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/HeapSort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/heapsort.dir/includes_C.rsp -g -o CMakeFiles\\heapsort.dir\\heap_sort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\HeapSort\\heap_sort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/HeapSort/heap_sort.c",
+  "output": "HeapSort/CMakeFiles/heapsort.dir/heap_sort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/build/HeapSort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/heapsort.dir/includes_C.rsp -g -o CMakeFiles\\heapsort.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Sort\\HeapSort\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Sort/HeapSort/main.c",
+  "output": "HeapSort/CMakeFiles/heapsort.dir/main.c.obj"
+}
+]

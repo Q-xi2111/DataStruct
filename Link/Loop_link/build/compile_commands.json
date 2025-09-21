@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Loop_link/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/LoopLink.dir/includes_C.rsp -g -o CMakeFiles\\LoopLink.dir\\LoopLink.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Loop_link\\LoopLink.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Loop_link/LoopLink.c",
+  "output": "CMakeFiles/LoopLink.dir/LoopLink.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Loop_link/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/LoopLink.dir/includes_C.rsp -g -o CMakeFiles\\LoopLink.dir\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Loop_link\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Loop_link/main.c",
+  "output": "CMakeFiles/LoopLink.dir/main.obj"
+}
+]

@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "keypath.h": "c",
+        "stdlib.h": "c",
+        "adjacencylist.h": "c"
+    }
+}

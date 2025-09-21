@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(Graph)
+
+add_subdirectory(MinTree)
+add_subdirectory(matrixGraph)
+add_subdirectory(CrossLink_Graph)
+add_subdirectory(ShortPath)
+add_subdirectory(KeyPath)
+add_subdirectory(Topologicsort)
+add_subdirectory(Adjacency_List)

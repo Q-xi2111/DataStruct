@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\arraystack.dir\\arraystack.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\Arraystack\\arraystack.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/arraystack.c",
+  "output": "CMakeFiles/arraystack.dir/arraystack.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\arraystack.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\Arraystack\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/main.c",
+  "output": "CMakeFiles/arraystack.dir/main.c.obj"
+}
+]

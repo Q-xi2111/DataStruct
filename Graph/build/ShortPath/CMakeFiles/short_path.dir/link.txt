@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\short_path.dir/objects.a
+D:\MinGW64\mingw64\bin\ar.exe qc CMakeFiles\short_path.dir/objects.a @CMakeFiles\short_path.dir\objects1.rsp
+D:\MinGW64\mingw64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\short_path.dir/objects.a -Wl,--no-whole-archive -o short_path.exe -Wl,--out-implib,libshort_path.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\short_path.dir\linkLibs.rsp

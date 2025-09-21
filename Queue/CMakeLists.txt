@@ -1,0 +1,5 @@
+project(Queue)
+set(ArrayQueue ArrayQueue.c ArrayQueue_test.c)
+add_executable(ArrayQueue ${ArrayQueue})
+set(LinkQueue LinkQueue_test.c LinkQueue.c)
+add_executable(LinkQueue ${LinkQueue})

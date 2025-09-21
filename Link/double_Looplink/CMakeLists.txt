@@ -1,0 +1,6 @@
+project(double_link)
+set(sourcefiles double_link.c main.c)
+add_executable(double_link ${sourcefiles})
+include_directories(DOUBLE_LOOPLINK)
+set(sourcefile double_link.c test_main.c)
+add_executable(newlink ${sourcefile})

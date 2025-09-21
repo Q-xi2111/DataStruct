@@ -1,0 +1,2 @@
+D:\MinGW64\mingw64\bin\ar.exe qc libtestframe.a CMakeFiles/testframe.dir/test_framework.c.obj
+D:\MinGW64\mingw64\bin\ranlib.exe libtestframe.a

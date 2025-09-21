@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "arraystack.h": "c",
+        "stdio.h": "c"
+    }
+}

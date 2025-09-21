@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\CrossLink.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\CrossLink_Graph\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/main.c",
+  "output": "CMakeFiles/CrossLink.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\CrossLink.dir\\CrossLink_Graph.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\CrossLink_Graph\\CrossLink_Graph.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/CrossLink_Graph.c",
+  "output": "CMakeFiles/CrossLink.dir/CrossLink_Graph.c.obj"
+}
+]

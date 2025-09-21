@@ -1,0 +1,65 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "double_link",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "double_link::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-double_link-Debug-d770bfb03d39bfc77be5.json",
+					"name" : "double_link",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "newlink::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-newlink-Debug-9e3af24414d91297c7c9.json",
+					"name" : "newlink",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/\u90b1mc/Desktop/formol_Data_structure/Link/double_Looplink/build",
+		"source" : "C:/Users/\u90b1mc/Desktop/formol_Data_structure/Link/double_Looplink"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

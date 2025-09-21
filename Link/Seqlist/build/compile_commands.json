@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Seqlist/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/sort.dir/includes_C.rsp -g -o CMakeFiles\\sort.dir\\function.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Seqlist\\function.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Seqlist/function.c",
+  "output": "CMakeFiles/sort.dir/function.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Seqlist/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/sort.dir/includes_C.rsp -g -o CMakeFiles\\sort.dir\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Seqlist\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Seqlist/main.c",
+  "output": "CMakeFiles/sort.dir/main.obj"
+}
+]

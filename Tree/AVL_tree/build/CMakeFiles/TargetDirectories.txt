@@ -1,0 +1,3 @@
+C:/Users/邱mc/Desktop/formol_Data_structure/Tree/AVL_tree/build/CMakeFiles/avl_tree.dir
+C:/Users/邱mc/Desktop/formol_Data_structure/Tree/AVL_tree/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/邱mc/Desktop/formol_Data_structure/Tree/AVL_tree/build/CMakeFiles/ZERO_CHECK.dir

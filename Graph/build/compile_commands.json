@@ -1,0 +1,104 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/MinTree",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Min_Tree.dir/includes_C.rsp -g -o CMakeFiles\\Min_Tree.dir\\kruskal.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\MinTree\\kruskal.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/MinTree/kruskal.c",
+  "output": "MinTree/CMakeFiles/Min_Tree.dir/kruskal.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/MinTree",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Min_Tree.dir/includes_C.rsp -g -o CMakeFiles\\Min_Tree.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\MinTree\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/MinTree/main.c",
+  "output": "MinTree/CMakeFiles/Min_Tree.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/MinTree",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Min_Tree.dir/includes_C.rsp -g -o CMakeFiles\\Min_Tree.dir\\prim.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\MinTree\\prim.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/MinTree/prim.c",
+  "output": "MinTree/CMakeFiles/Min_Tree.dir/prim.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/matrixGraph",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Matrix.dir/includes_C.rsp -g -o CMakeFiles\\Matrix.dir\\matrixGraph.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\matrixGraph\\matrixGraph.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/matrixGraph/matrixGraph.c",
+  "output": "matrixGraph/CMakeFiles/Matrix.dir/matrixGraph.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/matrixGraph",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/matrixgraph.dir/includes_C.rsp -g -o CMakeFiles\\matrixgraph.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\matrixGraph\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/matrixGraph/main.c",
+  "output": "matrixGraph/CMakeFiles/matrixgraph.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/CrossLink_Graph",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\CrossLink.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\CrossLink_Graph\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/main.c",
+  "output": "CrossLink_Graph/CMakeFiles/CrossLink.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/CrossLink_Graph",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\CrossLink.dir\\CrossLink_Graph.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\CrossLink_Graph\\CrossLink_Graph.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/CrossLink_Graph/CrossLink_Graph.c",
+  "output": "CrossLink_Graph/CMakeFiles/CrossLink.dir/CrossLink_Graph.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/ShortPath",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/short_path.dir/includes_C.rsp -g -o CMakeFiles\\short_path.dir\\Dijkstra.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\ShortPath\\Dijkstra.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/ShortPath/Dijkstra.c",
+  "output": "ShortPath/CMakeFiles/short_path.dir/Dijkstra.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/ShortPath",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/short_path.dir/includes_C.rsp -g -o CMakeFiles\\short_path.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\ShortPath\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/ShortPath/main.c",
+  "output": "ShortPath/CMakeFiles/short_path.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/KeyPath",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/keypath.dir/includes_C.rsp -g -o CMakeFiles\\keypath.dir\\keypath.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\KeyPath\\keypath.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/KeyPath/keypath.c",
+  "output": "KeyPath/CMakeFiles/keypath.dir/keypath.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/KeyPath",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/keypath.dir/includes_C.rsp -g -o CMakeFiles\\keypath.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\KeyPath\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/KeyPath/main.c",
+  "output": "KeyPath/CMakeFiles/keypath.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Topologicsort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Toposort.dir/includes_C.rsp -g -o CMakeFiles\\Toposort.dir\\Topologicsort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\Topologicsort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/Topologicsort.c",
+  "output": "Topologicsort/CMakeFiles/Toposort.dir/Topologicsort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Topologicsort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Topologicsort.dir/includes_C.rsp -g -o CMakeFiles\\Topologicsort.dir\\Topologicsort.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\Topologicsort.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/Topologicsort.c",
+  "output": "Topologicsort/CMakeFiles/Topologicsort.dir/Topologicsort.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Topologicsort",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Topologicsort.dir/includes_C.rsp -g -o CMakeFiles\\Topologicsort.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Topologicsort\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Topologicsort/main.c",
+  "output": "Topologicsort/CMakeFiles/Topologicsort.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Adjacency_List",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/adjacency_list.dir/includes_C.rsp -g -o CMakeFiles\\adjacency_list.dir\\adjacencyList.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Adjacency_List\\adjacencyList.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Adjacency_List/adjacencyList.c",
+  "output": "Adjacency_List/CMakeFiles/adjacency_list.dir/adjacencyList.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Adjacency_List",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\adjacency.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Adjacency_List\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Adjacency_List/main.c",
+  "output": "Adjacency_List/CMakeFiles/adjacency.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/build/Adjacency_List",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\adjacency.dir\\adjacencyList.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Graph\\Adjacency_List\\adjacencyList.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Graph/Adjacency_List/adjacencyList.c",
+  "output": "Adjacency_List/CMakeFiles/adjacency.dir/adjacencyList.c.obj"
+}
+]

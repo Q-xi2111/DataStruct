@@ -1,0 +1,4 @@
+C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build/CMakeFiles/Arraystack.dir
+C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build/CMakeFiles/LinkStack.dir
+C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build/CMakeFiles/edit_cache.dir
+C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build/CMakeFiles/rebuild_cache.dir

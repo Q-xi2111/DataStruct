@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/searchBT/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\BTsearch.dir\\BTsearch.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\searchBT\\BTsearch.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/searchBT/BTsearch.c",
+  "output": "CMakeFiles/BTsearch.dir/BTsearch.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/searchBT/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\BTsearch.dir\\main.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\searchBT\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/searchBT/main.c",
+  "output": "CMakeFiles/BTsearch.dir/main.c.obj"
+}
+]

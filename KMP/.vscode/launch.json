@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "test",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/build/kmp.exe",
+            "args": [],
+            "cwd": "${workspaceRoot}",
+            "stopAtEntry": false, 
+            "environment": [],
+            "console": "integratedTerminal",                                                 
+            "preLaunchTask": "Build my project"
+        }
+    ]
+}

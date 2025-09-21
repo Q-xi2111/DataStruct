@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build/Insert_sort/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build/test_framework/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build/Swapsort/cmake_install.cmake",
+		"C:/Users/\u90b1mc/Desktop/formol_Data_structure/Sort/build/HeapSort/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

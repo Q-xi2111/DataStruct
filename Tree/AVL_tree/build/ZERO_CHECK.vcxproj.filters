@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\邱mc\Desktop\formol_Data_structure\Tree\AVL_tree\build\CMakeFiles\5f1a4fd6919e7a04a679e9b798f0d971\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CC78AE3A-0A32-34E8-A7E1-C2D928EF7D83}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

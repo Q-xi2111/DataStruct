@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Arraystack.dir/includes_C.rsp -g -o CMakeFiles\\Arraystack.dir\\Arraystack\\arraystack.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\Arraystack\\arraystack.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/arraystack.c",
+  "output": "CMakeFiles/Arraystack.dir/Arraystack/arraystack.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/Arraystack.dir/includes_C.rsp -g -o CMakeFiles\\Arraystack.dir\\Arraystack\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\Arraystack\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/Arraystack/main.c",
+  "output": "CMakeFiles/Arraystack.dir/Arraystack/main.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/LinkStack.dir/includes_C.rsp -g -o CMakeFiles\\LinkStack.dir\\LinkStack\\LinkStack.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\LinkStack\\LinkStack.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/LinkStack/LinkStack.c",
+  "output": "CMakeFiles/LinkStack.dir/LinkStack/LinkStack.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/LinkStack.dir/includes_C.rsp -g -o CMakeFiles\\LinkStack.dir\\LinkStack\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Stack\\LinkStack\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Stack/LinkStack/main.c",
+  "output": "CMakeFiles/LinkStack.dir/LinkStack/main.obj"
+}
+]

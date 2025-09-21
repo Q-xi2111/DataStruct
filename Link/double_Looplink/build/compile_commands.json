@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/double_link.dir/includes_C.rsp -g -o CMakeFiles\\double_link.dir\\double_link.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\double_Looplink\\double_link.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/double_link.c",
+  "output": "CMakeFiles/double_link.dir/double_link.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/double_link.dir/includes_C.rsp -g -o CMakeFiles\\double_link.dir\\main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\double_Looplink\\main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/main.c",
+  "output": "CMakeFiles/double_link.dir/main.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/newlink.dir/includes_C.rsp -g -o CMakeFiles\\newlink.dir\\double_link.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\double_Looplink\\double_link.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/double_link.c",
+  "output": "CMakeFiles/newlink.dir/double_link.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe  @CMakeFiles/newlink.dir/includes_C.rsp -g -o CMakeFiles\\newlink.dir\\test_main.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Link\\double_Looplink\\test_main.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Link/double_Looplink/test_main.c",
+  "output": "CMakeFiles/newlink.dir/test_main.obj"
+}
+]

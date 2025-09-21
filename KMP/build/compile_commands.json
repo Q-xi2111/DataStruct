@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/KMP/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\kmp.dir\\KMP.c.obj -c C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\KMP\\KMP.c",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/KMP/KMP.c",
+  "output": "CMakeFiles/kmp.dir/KMP.c.obj"
+}
+]

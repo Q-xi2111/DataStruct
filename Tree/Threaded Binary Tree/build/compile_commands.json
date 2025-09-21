@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Threaded Binary Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\ThreadingBT.dir\\ThreadBT.c.obj -c \"C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\Threaded Binary Tree\\ThreadBT.c\"",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Threaded Binary Tree/ThreadBT.c",
+  "output": "CMakeFiles/ThreadingBT.dir/ThreadBT.c.obj"
+},
+{
+  "directory": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Threaded Binary Tree/build",
+  "command": "D:\\MinGW64\\mingw64\\bin\\gcc.exe   -g -o CMakeFiles\\ThreadingBT.dir\\main.c.obj -c \"C:\\Users\\邱mc\\Desktop\\formol_Data_structure\\Tree\\Threaded Binary Tree\\main.c\"",
+  "file": "C:/Users/邱mc/Desktop/formol_Data_structure/Tree/Threaded Binary Tree/main.c",
+  "output": "CMakeFiles/ThreadingBT.dir/main.c.obj"
+}
+]
